@@ -1071,7 +1071,7 @@
         "MAE": 34788.3,
         "RMSE": 42514.6,
         "MAPE (%)": 2.65,
-        "Waktu latih (detik)": 0.025,
+        "Waktu latih (detik)": 0.19,
         "Interpretabilitas (1-5)": 4
       },
       {
@@ -1080,16 +1080,16 @@
         "MAE": 74388.8,
         "RMSE": 90055.2,
         "MAPE (%)": 5.97,
-        "Waktu latih (detik)": 0.198,
+        "Waktu latih (detik)": 0.57,
         "Interpretabilitas (1-5)": 4
       },
       {
         "Model": "LSTM",
-        "Konfigurasi": "window = 24, layer = 2, unit = 64/32, epoch = 104",
-        "MAE": 90531.5,
-        "RMSE": 102347.2,
-        "MAPE (%)": 6.79,
-        "Waktu latih (detik)": 10.698,
+        "Konfigurasi": "window = 24, layer = 2, unit = 64/32, epoch = 42",
+        "MAE": 169972.4,
+        "RMSE": 187361.2,
+        "MAPE (%)": 12.71,
+        "Waktu latih (detik)": 18.16,
         "Interpretabilitas (1-5)": 2
       }
     ],
@@ -1101,7 +1101,7 @@
         "sarima": 1290097,
         "sarima_ci_low": 1101542,
         "sarima_ci_high": 1478653,
-        "lstm": 1274579
+        "lstm": 1348999
       },
       {
         "tanggal": "2025-12-01",
@@ -1110,7 +1110,7 @@
         "sarima": 1416924,
         "sarima_ci_low": 1150266,
         "sarima_ci_high": 1683581,
-        "lstm": 1272805
+        "lstm": 1348999
       },
       {
         "tanggal": "2026-01-01",
@@ -1119,7 +1119,7 @@
         "sarima": 1334669,
         "sarima_ci_low": 1008081,
         "sarima_ci_high": 1661257,
-        "lstm": 1258149
+        "lstm": 1348999
       },
       {
         "tanggal": "2026-02-01",
@@ -1128,7 +1128,7 @@
         "sarima": 1245541,
         "sarima_ci_low": 868430,
         "sarima_ci_high": 1622652,
-        "lstm": 1219575
+        "lstm": 1342398
       },
       {
         "tanggal": "2026-03-01",
@@ -1137,7 +1137,7 @@
         "sarima": 1246400,
         "sarima_ci_low": 824777,
         "sarima_ci_high": 1668023,
-        "lstm": 1241040
+        "lstm": 1286288
       },
       {
         "tanggal": "2026-04-01",
@@ -1146,7 +1146,7 @@
         "sarima": 1297638,
         "sarima_ci_low": 835773,
         "sarima_ci_high": 1759503,
-        "lstm": 1279948
+        "lstm": 1276386
       },
       {
         "tanggal": "2026-05-01",
@@ -1155,7 +1155,7 @@
         "sarima": 1383386,
         "sarima_ci_low": 884515,
         "sarima_ci_high": 1882257,
-        "lstm": 1285230
+        "lstm": 1253282
       },
       {
         "tanggal": "2026-06-01",
@@ -1164,7 +1164,7 @@
         "sarima": 1472789,
         "sarima_ci_low": 939474,
         "sarima_ci_high": 2006105,
-        "lstm": 1312281
+        "lstm": 1226877
       },
       {
         "tanggal": "2026-07-01",
@@ -1173,7 +1173,7 @@
         "sarima": 1543933,
         "sarima_ci_low": 978267,
         "sarima_ci_high": 2109600,
-        "lstm": 1373911
+        "lstm": 1246681
       },
       {
         "tanggal": "2026-08-01",
@@ -1182,7 +1182,7 @@
         "sarima": 1560094,
         "sarima_ci_low": 963829,
         "sarima_ci_high": 2156359,
-        "lstm": 1428871
+        "lstm": 1269785
       },
       {
         "tanggal": "2026-09-01",
@@ -1191,7 +1191,7 @@
         "sarima": 1495891,
         "sarima_ci_low": 870523,
         "sarima_ci_high": 2121260,
-        "lstm": 1397326
+        "lstm": 1226877
       },
       {
         "tanggal": "2026-10-01",
@@ -1200,7 +1200,7 @@
         "sarima": 1463434,
         "sarima_ci_low": 810258,
         "sarima_ci_high": 2116610,
-        "lstm": 1368110
+        "lstm": 1167467
       }
     ],
     "sarima_ljungbox": {

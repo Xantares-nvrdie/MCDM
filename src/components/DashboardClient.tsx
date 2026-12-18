@@ -1390,7 +1390,7 @@ export default function DashboardClient({ data }: { data: DashboardPayload }) {
                       checked={showLstm}
                       onChange={(e) => setShowLstm(e.target.checked)}
                     />
-                    LSTM 2-Layer (6,79%)
+                    LSTM 2-Layer (12,71%)
                   </label>
                 </div>
               </div>
@@ -1563,12 +1563,13 @@ export default function DashboardClient({ data }: { data: DashboardPayload }) {
                   style={{ color: "var(--ink-secondary)" }}
                 >
                   <strong>Temuan Tahap 2:</strong> Pada seri bulanan sepanjang
-                  226 bulan dengan satu pola musiman tahunan, LSTM (MAPE 6,79%,
-                  waktu latih 10,70 detik) tidak mengungguli SARIMA (5,97%,
-                  Ljung-Box p=0,392 pada lag 12 dan p=0,739 pada lag 24) maupun{" "}
-                  <em>baseline</em> Tahap 1 STL+ARIMA (2,65%, waktu latih 0,025
-                  detik). Tambahan biaya komputasi LSTM tidak sepadan pada data
-                  bulanan pendek tanpa fitur eksogen multivariat.
+                  226 bulan dengan satu pola musiman tahunan, LSTM (MAPE 12,71%,
+                  waktu latih 18,16 detik di Google Colab) tidak mengungguli
+                  SARIMA (5,97%, waktu latih 0,57 detik, Ljung-Box p=0,39 pada
+                  lag 12 dan p=0,74 pada lag 24) maupun <em>baseline</em> Tahap
+                  1 STL+ARIMA (2,65%, waktu latih 0,19 detik). Tambahan biaya
+                  komputasi LSTM tidak sepadan pada data bulanan pendek tanpa
+                  fitur eksogen multivariat.
                 </p>
               </div>
             </section>
